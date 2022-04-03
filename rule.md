@@ -30,3 +30,16 @@ actionbarに表示する情報を変更します。<br>
 |:-:|:-:|
 | Boat | ボートに乗っている/いない |
 | Elytra | エリトラで飛行している/していない |
+<br>
+
+* Items<br>
+アイテム関連の処理を行います。<br>
+実行例 : `/data modify storage cfrace_utils:rule Generic.Items.Boat set value 1b`
+
+| path | effect |
+|:-:|:-:|
+| Boat | ボートを配布 |
+| BoatAutoDestroy | プレイヤーの乗っていないボートを自動破壊 |
+| Elytra | エリトラを配布 |
+| ElytraSBoost | 着地時にエリトラスタートブーストを配布 |
+| BlockAndMine | ツルハシとブロックを配布 |
