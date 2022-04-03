@@ -1,1 +1,7 @@
-Welcome to the cfrace_utils wiki!
+cfrace_utilsでレースを遊ぶには以下の手順を行います。
+
+0: ワールドの準備
+
+1: コースを登録する
+
+2: レースを遊ぶ
