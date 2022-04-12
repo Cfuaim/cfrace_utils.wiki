@@ -1,5 +1,5 @@
 storage cfrace_utils:rule の値を変更することでレースの設定を変更できます<br>
-# Settings
+## Settings
 レース自体のシステム設定です。
 
 * Lobby<br>
@@ -18,7 +18,7 @@ storage cfrace_utils:rule の値を変更することでレースの設定を変
 実行例 : `/data modify storage cfrace_utils:rule Settings.DisablePersonalBest set value 1b`
 <br>
 
-# Generic
+## Generic
 レース中の全プレイヤーに適用されるルールです。
 * Gamemode<br>
 レース開始時に参加プレイヤーを設定したゲームモードに変更します。<br>
