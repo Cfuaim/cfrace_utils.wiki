@@ -14,7 +14,7 @@ storage cfrace_utils:rule の値を変更することでレースの設定を変
 <br>
 
 * DisablePersonalBest<br>
-個人記録機能を停止します。不特定多数の人が参加する場合、負荷が大きくなるので設定することを推奨します。<br>
+個人記録機能を停止します。多数の人が参加する場合、負荷が大きくなるので設定することを推奨します。<br>
 実行例 : `/data modify storage cfrace_utils:rule Settings.DisablePersonalBest set value 1b`
 <br>
 
