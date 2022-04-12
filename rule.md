@@ -1,9 +1,11 @@
-storage cfrace_utils:rule の値を変更することでレース中にかかるエフェクトや配布されるアイテム等を設定できます。<br>
+storage cfrace_utils:rule の値を変更することでレースの設定を変更できます<br>
 # Settings
 レース自体のシステム設定です。
-* DisablePersonalBest<br>
-個人記録機能を停止します。不特定多数の人が参加する場合、負荷が大きくなるので設定することを推奨します。<br>
-実行例 : `/data modify storage cfrace_utils:rule Settings.DisablePersonalBest set value 1b`
+
+* Lobby<br>
+値が設定されている場合、レース終了後に全プレイヤーをこの座標へtpします。<br>
+コースマネージャーからも設定できます。<br>
+実行例 : `/data modify storage cfrace_utils:rule Settings.Lobby set value [8,64,8]`
 <br>
 
 * Laps<br>
@@ -11,8 +13,13 @@ storage cfrace_utils:rule の値を変更することでレース中にかかる
 実行例 : `/data modify storage cfrace_utils:rule Settings.Laps set value 3b`
 <br>
 
+* DisablePersonalBest<br>
+個人記録機能を停止します。不特定多数の人が参加する場合、負荷が大きくなるので設定することを推奨します。<br>
+実行例 : `/data modify storage cfrace_utils:rule Settings.DisablePersonalBest set value 1b`
+<br>
+
 # Generic
-レース中のプレイヤーに適用されるルールです。
+レース中の全プレイヤーに適用されるルールです。
 * Gamemode<br>
 レース開始時に参加プレイヤーを設定したゲームモードに変更します。<br>
 実行例 : `/data modify storage cfrace_utils:rule Generic.Gamemode set value "survival"`
